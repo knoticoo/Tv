@@ -1,0 +1,10 @@
+{
+  "id": "com.webos.iptv.player",
+  "version": "0.1.0",
+  "vendor": "webOS IPTV",
+  "type": "web",
+  "main": "index.html",
+  "title": "webOS IPTV",
+  "disableBackHistoryAPI": true
+}
+

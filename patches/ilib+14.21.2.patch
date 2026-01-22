@@ -1,0 +1,33 @@
+diff --git a/node_modules/ilib/lib/ilib-qt.js b/node_modules/ilib/lib/ilib-qt.js
+new file mode 100644
+index 0000000..410380d
+--- /dev/null
++++ b/node_modules/ilib/lib/ilib-qt.js
+@@ -0,0 +1,5 @@
++var ilib = require("./ilib.js");
++// Stub loader for environments that don't provide Qt.
++// This file exists to satisfy bundlers that statically resolve conditional requires.
++module.exports = ilib;
++
+diff --git a/node_modules/ilib/lib/ilib-rhino.js b/node_modules/ilib/lib/ilib-rhino.js
+new file mode 100644
+index 0000000..490830c
+--- /dev/null
++++ b/node_modules/ilib/lib/ilib-rhino.js
+@@ -0,0 +1,5 @@
++var ilib = require("./ilib.js");
++// Stub loader for environments that don't provide Rhino.
++// This file exists to satisfy bundlers that statically resolve conditional requires.
++module.exports = ilib;
++
+diff --git a/node_modules/ilib/lib/ilib-ringo.js b/node_modules/ilib/lib/ilib-ringo.js
+new file mode 100644
+index 0000000..d509ab7
+--- /dev/null
++++ b/node_modules/ilib/lib/ilib-ringo.js
+@@ -0,0 +1,5 @@
++var ilib = require("./ilib.js");
++// Stub loader for environments that don't provide RingoJS.
++// This file exists to satisfy bundlers that statically resolve conditional requires.
++module.exports = ilib;
++
